@@ -3,7 +3,7 @@ Customer & Product Performance Dashboard (Power BI)
 > **Power BI dashboard analyzing customer purchasing behavior, repeat demand, product category sales, and SKU-level performance.**
 
 ## 🖼️ Project Preview
-![Customer & Product Performance Dashboard Preview](project-preview.png)
+![Customer & Product Performance Dashboard Preview](project-preview.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Sales logs did not clearly show which products drove repeat orders or how customer segments contributed to total revenue.
